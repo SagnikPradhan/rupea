@@ -10,11 +10,11 @@
 		"check": "node node_modules/@typescript/native/bin/tsc -p ."
 	},
 	"dependencies": {
-		"valibot": "1.5.0"
+		"valibot": "1.6.0"
 	},
 	"devDependencies": {
 		"@tsconfig/strictest": "^2.0.9",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
 		"@typescript/native": "npm:typescript@^7.0.2"
 	}
 }
